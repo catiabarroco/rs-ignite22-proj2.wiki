@@ -1,8 +1,9 @@
 ## GIT GITHUB 
 
+git init  
+
 rm -rf .git 
 
-git init  
 
 git remote add origin git@github.com:NAMEFOLDER.git
 
